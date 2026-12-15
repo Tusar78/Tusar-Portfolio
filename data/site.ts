@@ -16,6 +16,7 @@ export const site = {
   socials: {
     linkedin: "https://www.linkedin.com/in/tusar78/",
     github: "https://github.com/Tusar78",
+    facebook: "https://www.facebook.com/tusar.ali.2026",
   },
   stats: [
     { value: "4+", label: "Years of experience" },
